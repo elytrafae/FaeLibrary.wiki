@@ -1,3 +1,3 @@
 ## Prerequisite Knowledge
-### [How to include the library](How-to-include-the-library)
-### [Extension Interfaces](Extension-Interfaces)
+* [How to include the library](How-to-include-the-library)
+* [Extension Interfaces](Extension-Interfaces)
