@@ -5,6 +5,7 @@
 * [Extension Interfaces](Extension-Interfaces)
 
 ## API References
+* [FaeUtils](FaeUtils)
 * [IFaeBuff](IFaeBuff)
 * [IFaeGlobalProjectile](IFaeGlobalProjectile)
 * [IFaeModPlayer](IFaeModPlayer)
