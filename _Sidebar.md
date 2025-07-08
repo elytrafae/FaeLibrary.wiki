@@ -1,2 +1,2 @@
 ## Prerequisite Knowledge
-[Extension Interfaces](/Extension-Interfaces)
+[Extension Interfaces](Extension-Interfaces)
