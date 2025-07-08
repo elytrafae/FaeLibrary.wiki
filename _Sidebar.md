@@ -9,3 +9,7 @@
 * [IFaeBuff](IFaeBuff)
 * [IFaeGlobalProjectile](IFaeGlobalProjectile)
 * [IFaeModPlayer](IFaeModPlayer)
+* [ItemCondition](ItemCondition)
+* [FaeCustomItemSlot](FaeCustomItemSlot)
+* [Player Extensions](Player-Extensions)
+* [Projectile Extensions](Projectile-Extensions)
