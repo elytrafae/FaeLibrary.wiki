@@ -1,4 +1,5 @@
 FaeCustomUIItemSlot is a reimplementation of the vanilla item slot UI element, with the goals of allowing a lot more customization.
+
 NOTE: FaeCustomUIItemSlot does NOT inherit from UIItemSlot! However, it acts like one!
 
 It is heavily recommended to make subclasses for this class, I order to make use of the overridable method: `CanInsertItem`
