@@ -5,7 +5,9 @@ ItemCondition(LocalizedText Text, Func<Item, bool> Predicate)
 ItemCondition(string LocalizationKey, Func<Item, bool> Predicate)
 ItemCondition(Mod mod, string name, Func<Item, bool> Predicate)
 
-And can be checked by calling IsMet(Item item)
+Can be checked by calling IsMet(Item item)
+
+And the LocalizedText can be fetched by getting Text
 
 FaeLib defines a few of these:
 - Any
