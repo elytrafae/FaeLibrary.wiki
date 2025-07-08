@@ -1,4 +1,4 @@
-# public static void InsertShimmerResult(int result, int ingredient)
+## public static void InsertShimmerResult(int result, int ingredient)
 NOTE: This method was simply copy-pasted from Calamity. This is the best way something like this can be achieved, so credit to them.
 
 Adds a shimmer recipe, while having the `result` transform into the `ingredient`'s original result.
