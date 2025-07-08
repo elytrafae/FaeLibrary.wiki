@@ -5,4 +5,5 @@ It is heavily recommended to make subclasses for this class, I order to make use
 
 Constructor:
 FaeCustomUIItemSlot(Item[] inventory, int slot, float scale, int context)
+
 NOTE: The context here is purely for display purposes. The slot's filter is entirely controlled by `CanInsertItem`
