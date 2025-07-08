@@ -4,7 +4,7 @@ I would recommend using the method's full name for implementation to minimize us
 
 The following is an example for making every magic projectile benefit from summon tag bonuses.
 
-```
+```cs
 public class MyExampleGlobalProjectile : GlobalProjectile, IFaeGlobalProjectile {
 
     bool? IFaeGlobalProjectile.CanBenefitFromSummonTagBonuses(Projectile projectile) {
